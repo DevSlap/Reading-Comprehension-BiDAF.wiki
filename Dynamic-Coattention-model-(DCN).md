@@ -1,6 +1,6 @@
-# SQUAD-Reading-Comprehension project
 
-## Dynamic Coattention model (DCN)
+
+
 ### Problem:
  Due to their single-pass nature, they have no way to recover from local maxima corresponding to incorrect answers.
 ### Solution:
