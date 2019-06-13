@@ -1,0 +1,2 @@
+* Match the question and passage with gated attention-based recurrent networks to obtain the question-aware passage representation.
+* a self-matching attention mechanism refines the representation by matching the passage against itself, which effectively encodes information from the whole passage
